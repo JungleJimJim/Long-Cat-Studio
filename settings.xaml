@@ -1,0 +1,25 @@
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Settings" Width="560" SizeToContent="Height" WindowStartupLocation="CenterOwner" ResizeMode="NoResize" Background="#10141E" Foreground="#F3F6FB" FontFamily="Segoe UI" FontSize="14"><Window.Resources>THEME</Window.Resources>
+<ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled"><StackPanel Margin="24"><TextBlock FontSize="24" FontWeight="SemiBold" Margin="0,0,0,14">Settings</TextBlock>
+<Border Style="{StaticResource card}"><StackPanel>
+<TextBlock Style="{StaticResource label}">Rendering on this computer</TextBlock>
+<TextBlock Style="{StaticResource note}">LongCat Avatar 1.6  ·  W4A8  ·  8 steps  ·  H.264 + AAC&#10;ComfyUI 0.49.0  ·  LongCat Avatar Native</TextBlock>
+<CheckBox x:Name="autoPlay" Content="Open the video after rendering" Margin="0,16,0,6"/>
+<CheckBox x:Name="remember" Content="Remember inputs and prompt on this PC"/>
+<StackPanel x:Name="destination" Margin="0,10,0,16">
+<DockPanel Margin="0,0,0,7"><Button x:Name="resetPath" DockPanel.Dock="Right" Content="Restore default" Background="Transparent" Foreground="#73E8C9" Padding="4,2"/><TextBlock VerticalAlignment="Center" FontWeight="SemiBold" FontSize="15">Video save folder</TextBlock></DockPanel>
+<DockPanel><Button x:Name="browsePath" DockPanel.Dock="Right" Content="Browse…" Margin="8,0,0,0"/><TextBox x:Name="where" TextWrapping="Wrap" MaxHeight="86" VerticalScrollBarVisibility="Auto" VerticalContentAlignment="Center" ToolTip="Paste a folder path or choose Browse" /></DockPanel>
+<TextBlock x:Name="hint" Style="{StaticResource note}" Margin="0,7,0,0">Only new videos will be saved here.</TextBlock>
+</StackPanel>
+<UniformGrid Rows="1"><Button x:Name="folder" Content="App folder" Margin="0,0,6,0"/><Button x:Name="log" Content="Render log" Margin="0,0,6,0"/><Button x:Name="guide" Content="User guide"/></UniformGrid></StackPanel></Border>
+<Border Style="{StaticResource card}" Margin="0,14"><StackPanel>
+<DockPanel><Button x:Name="updates" DockPanel.Dock="Right" Content="Check for updates" ToolTip="Check the latest stable Studio release on GitHub"/>
+<StackPanel><TextBlock FontWeight="SemiBold" FontSize="17">Long Cat Studio</TextBlock>
+<TextBlock x:Name="version" Style="{StaticResource note}"/></StackPanel></DockPanel>
+<DockPanel Margin="0,6,0,0"><Button x:Name="release" DockPanel.Dock="Right" Content="View release ↗" Foreground="#73E8C9" Background="Transparent" Padding="6,3" Visibility="Collapsed"/>
+<TextBlock x:Name="updateStatus" Style="{StaticResource note}" VerticalAlignment="Center"/></DockPanel>
+<TextBlock Margin="0,10,0,0" TextWrapping="Wrap" Text="For more free stuff check out:"/>
+<Button x:Name="store" HorizontalAlignment="Left" Background="Transparent" Padding="0,8" Foreground="#73E8C9" Content="https://junglejimjim.github.io/3D/"/>
+<TextBlock Style="{StaticResource note}">Model by Meituan LongCat Team. Independent desktop UI.</TextBlock>
+</StackPanel></Border>
+<Button x:Name="done" Style="{StaticResource primary}" Content="Done" IsDefault="True"/>
+</StackPanel></ScrollViewer></Window>

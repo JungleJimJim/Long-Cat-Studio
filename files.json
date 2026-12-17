@@ -1,0 +1,44 @@
+[
+  {
+    "name": "ComfyUI_windows_portable_nvidia.7z",
+    "size": 2061674932,
+    "url": "https://github.com/Comfy-Org/ComfyUI/releases/download/v0.49.0/ComfyUI_windows_portable_nvidia.7z",
+    "hash": "e9b0c0ca2cb171082f814489e106e377aaa20034aa3a9acb3ffd32667e95405d"
+  },
+  {
+    "name": "audio_encoders/whisper_large_v3_encoder_fp16.safetensors",
+    "size": 1273994472,
+    "url": "https://huggingface.co/PedroMarinhoDev/LongCat-Video-Avatar-1.6-ComfyUI/resolve/229fc63c857ab7c2a0cac1e20e25b5b3b356d57b/audio_encoders/whisper_large_v3_encoder_fp16.safetensors",
+    "hash": "819f90cbc19308e228adacd22ef4911814c22b7858c2b6c72b7150cfda26fbdd"
+  },
+  {
+    "name": "diffusion_models/longcat-video-avatar/longcat_video_avatar_1.6_w4a8.safetensors",
+    "size": 9478132896,
+    "url": "https://huggingface.co/PedroMarinhoDev/LongCat-Video-Avatar-1.6-ComfyUI/resolve/229fc63c857ab7c2a0cac1e20e25b5b3b356d57b/diffusion_models/longcat-video-avatar/longcat_video_avatar_1.6_w4a8.safetensors",
+    "hash": "933ec0f945b5c34f2f7cb83ca85302f57167ee0786fc165b9b4d408b5159ecd7"
+  },
+  {
+    "name": "loras/longcat-video-avatar/longcat_video_avatar_1.6_dmd_lora_bf16.safetensors",
+    "size": 1664211200,
+    "url": "https://huggingface.co/PedroMarinhoDev/LongCat-Video-Avatar-1.6-ComfyUI/resolve/229fc63c857ab7c2a0cac1e20e25b5b3b356d57b/loras/longcat-video-avatar/longcat_video_avatar_1.6_dmd_lora_bf16.safetensors",
+    "hash": "295c99b412951e159ea3e301186d90be3c2d373118cbff204b8e0ee052d29433"
+  },
+  {
+    "name": "loras/longcat-video-avatar/longcat_video_avatar_1.6_opsd_lora_bf16.safetensors",
+    "size": 1664211200,
+    "url": "https://huggingface.co/PedroMarinhoDev/LongCat-Video-Avatar-1.6-ComfyUI/resolve/229fc63c857ab7c2a0cac1e20e25b5b3b356d57b/loras/longcat-video-avatar/longcat_video_avatar_1.6_opsd_lora_bf16.safetensors",
+    "hash": "3841da4f3d5d6b2629e708089407ddcae63f7ab831368364ef37951890f1c607"
+  },
+  {
+    "name": "text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+    "size": 6735906897,
+    "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/d6258323e18f14c60d37899da97ca555f3118259/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+    "hash": "c3355d30191f1f066b26d93fba017ae9809dce6c627dda5f6a66eaa651204f68"
+  },
+  {
+    "name": "vae/wan_2.1_vae.safetensors",
+    "size": 253815318,
+    "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/d6258323e18f14c60d37899da97ca555f3118259/split_files/vae/wan_2.1_vae.safetensors",
+    "hash": "2fc39d31359a4b0a64f55876d8ff7fa8d780956ae2cb13463b0223e15148976b"
+  }
+]

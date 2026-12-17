@@ -1,0 +1,77 @@
+LONG CAT STUDIO 1.2.0   /   Jungle Jim
+Windows 11 x64  ·  LongCat-Video-Avatar 1.6  ·  Local NVIDIA inference
+
+FIRST VIDEO
+Open LongCat Studio.exe. Choose Try sample, then Create video. Play latest opens
+the newest MP4 in your default player. Videos opens the folder with all results.
+
+YOUR OWN MATERIAL
+Drop a portrait (JPG or PNG) and a recording on the window. You can also use
+Choose image and Choose audio. Use a single visible face and clear speech with
+little background noise. If you skip the image, describe your character in the
+prompt. Use media you have permission to animate.
+
+The recording supplies the words. Describe the scene, expression and motion in
+the prompt. Keep the same seed for similar takes, or use Shuffle for variation.
+Auto chooses a shape near the portrait's aspect. The final image is center-cropped.
+Use Compact for previews. Standard increases detail and memory use. First 3.72
+seconds uses one generation segment or less. Full recording follows the speech
+in overlapping segments. Long recordings take longer and may vary in identity.
+The result is an MP4 with H.264 video at 25 fps and mono AAC audio.
+
+LOCAL STORAGE AND PRIVACY
+The worker runs on this computer and exits after each job. No server, API key
+or media upload is required. New videos go to the Videos folder in the installation
+by default. In Settings under Video save folder, click Browse or paste an existing
+folder path, then click Done. Studio remembers it even with Remember inputs off.
+Videos and Play latest follow your selection. Existing videos stay where they are.
+Choose Restore default and click Done to switch back. If a drive is disconnected,
+reconnect it or select another folder before rendering.
+Remember inputs is optional and saves paths and the prompt in studio.json.
+A job file exists during a run. Logs may contain file paths and technical details.
+A forced exit can leave temporary files in scratch. With Studio closed, any
+unfinished MP4 in scratch/longcat_avatar can be removed.
+
+CHECK FOR UPDATES
+In Settings, select Check for updates. Studio contacts GitHub only when you
+request a check. It compares the latest stable app release with your installed
+version. If an update is available, choose View release, download the installer,
+close Studio and run setup in your current installation folder. Studio updates
+are separate from the LongCat Avatar 1.6 model version.
+https://github.com/JungleJimJim/Long-Cat-Studio/releases/latest
+
+INSTALL OR REPAIR
+The setup EXE downloads about 23.13 GB once. Allow 35 GB free on an NTFS disk
+plus space for your videos. Setup uses Windows PowerShell, curl and tar. Select
+your target and shortcuts, then Install Studio. Use a recent NVIDIA driver.
+Keep Studio closed when running setup again in the same folder. It checks all
+six weight hashes and resumes partial downloads. If a checked file is damaged,
+move it aside and retry. To replace a damaged runtime, save your videos first
+and install into a fresh folder. Existing ComfyUI installs are independent.
+The program is portable. To remove it, close it, save Videos elsewhere, then
+remove its dedicated installation folder and shortcuts.
+
+TROUBLESHOOTING
+If GPU memory runs low, close games and other GPU workloads and choose Compact.
+Keep Windows virtual memory enabled and sufficient disk space for offloading.
+Use Settings > Render log to diagnose failures. For install problems see setup.log
+and cuda.log inside the target folder. Try a short path on C: for extraction errors.
+If a recording fails, try a normal PCM WAV. Playback uses Windows file associations.
+
+CREDITS AND SOURCE
+Desktop interface and installer by Jungle Jim. Independent application.
+For more free stuff check out:
+https://junglejimjim.github.io/3D/
+
+LongCat-Video-Avatar 1.6 by Meituan LongCat Team
+https://meigen-ai.github.io/LongCat-Video-Avatar-1.6-Page/
+https://huggingface.co/meituan-longcat/LongCat-Video-Avatar-1.6
+Native ComfyUI nodes by PedroMarinhoDev, commit 31fbd2209aeaa4c81534a23266f635832336d211
+https://github.com/PedroMarinhoDev/ComfyUI-LongCat-Avatar
+https://huggingface.co/PedroMarinhoDev/LongCat-Video-Avatar-1.6-ComfyUI
+https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged
+https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0
+Studio source and the included Python node code are distributed under GPL v3.
+See extensions/longcat/LICENSE, LICENSE-MIT and NOTICE. Third-party downloads
+retain their respective terms. Exact URLs, revisions and SHA-256 are in files.json.
+The synthetic demo voice was made with Windows speech synthesis.

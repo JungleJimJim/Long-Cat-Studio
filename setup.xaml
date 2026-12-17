@@ -1,0 +1,17 @@
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="LongCat Avatar Studio Setup" Width="650" SizeToContent="Height" WindowStartupLocation="CenterScreen" ResizeMode="NoResize" Background="#10141E" Foreground="#F3F6FB" FontFamily="Segoe UI" FontSize="14"><Window.Resources>THEME</Window.Resources>
+<StackPanel Margin="28">
+<TextBlock FontWeight="Bold" Foreground="#73E8C9" FontSize="12">JUNGLE JIM   /   WINDOWS SETUP</TextBlock>
+<TextBlock FontSize="28" FontWeight="SemiBold" Margin="0,6,0,6">LongCat Avatar 1.6</TextBlock>
+<TextBlock Style="{StaticResource note}" Margin="0,0,0,18">Includes a private NVIDIA runtime and six model files. Setup downloads 23.1 GB from GitHub and Hugging Face on a fresh install. Allow 35 GB of free space.</TextBlock>
+<Border Style="{StaticResource card}"><StackPanel x:Name="options">
+<TextBlock Style="{StaticResource label}">Installation folder</TextBlock>
+<DockPanel><Button x:Name="browse" Content="Browse" DockPanel.Dock="Right" Margin="8,0,0,0"/><TextBox x:Name="target"/></DockPanel>
+<TextBlock Style="{StaticResource note}" Margin="0,7,0,12">Choose an empty local folder or an existing LongCat Studio installation.</TextBlock>
+<CheckBox x:Name="desk" Content="Create a desktop shortcut" IsChecked="True"/>
+<CheckBox x:Name="menu" Content="Create a Start menu shortcut" IsChecked="True"/>
+<CheckBox x:Name="launch" Content="Open Studio when ready" IsChecked="True"/>
+</StackPanel></Border>
+<TextBlock x:Name="status" Margin="2,18,0,10" TextWrapping="Wrap" Text="Ready to install   ·   Downloads can be resumed"/>
+<ProgressBar x:Name="meter" Margin="0,0,0,18"/>
+<DockPanel><Button x:Name="install" Style="{StaticResource primary}" Content="Install Studio" DockPanel.Dock="Right" IsDefault="True" MinWidth="166"/><TextBlock x:Name="detail" Style="{StaticResource note}" VerticalAlignment="Center" Margin="0,0,10,0" Text="Runs locally after setup. No account needed."/></DockPanel>
+</StackPanel></Window>
