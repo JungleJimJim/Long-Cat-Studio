@@ -1,4 +1,4 @@
-# Long Cat Studio
+# Long Cat Studio for 16gb VRAM machines
 
 Create talking portraits on a Windows PC using LongCat-Video-Avatar 1.6. Choose a picture, add a voice recording and describe the movement. Leave the picture blank to generate a character from the prompt.
 
